@@ -1,0 +1,475 @@
+{
+  "pais": "Algeria",
+  "codigo": "ALG",
+  "tecnico": "PETKOVIC Vladimir",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "MASTIL Melvin",
+      "posicao": "GK",
+      "nomeCamisa": "MASTIL",
+      "clube": "FC Stade Nyonnais (SUI)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "MANDI Aissa",
+      "posicao": "DF",
+      "nomeCamisa": "MANDI",
+      "clube": "Lille OSC (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "ABADA Achref",
+      "posicao": "DF",
+      "nomeCamisa": "ABADA",
+      "clube": "USM Alger (ALG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "TOUGAI Mohamed Amine",
+      "posicao": "DF",
+      "nomeCamisa": "TOUGAI",
+      "clube": "Espérance De Tunisie (TUN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "BELAID Zineddine",
+      "posicao": "DF",
+      "nomeCamisa": "BELAID",
+      "clube": "JS Kabylie (ALG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "ZERROUKI Ramiz",
+      "posicao": "MF",
+      "nomeCamisa": "ZERROUKI",
+      "clube": "FC Twente (NED)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "MAHREZ Riyad",
+      "posicao": "FW",
+      "nomeCamisa": "MAHREZ",
+      "clube": "Al Ahli FC (KSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "AOUAR Houssem",
+      "posicao": "MF",
+      "nomeCamisa": "AOUAR",
+      "clube": "Al Ittihad (KSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "GOUIRI Amine",
+      "posicao": "FW",
+      "nomeCamisa": "GOUIRI",
+      "clube": "Olympique Marseille (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "CHAIBI Fares",
+      "posicao": "MF",
+      "nomeCamisa": "CHAIBI",
+      "clube": "Eintracht Frankfurt (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "HADJ MOUSSA Anis",
+      "posicao": "FW",
+      "nomeCamisa": "HADJ MOUSSA",
+      "clube": "Feyenoord Rotterdam (NED)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "BENBOUALI Nadhir",
+      "posicao": "FW",
+      "nomeCamisa": "BENBOUALI",
+      "clube": "Györi ETO FC (HUN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "HADJAM Jaouen",
+      "posicao": "DF",
+      "nomeCamisa": "HADJAM",
+      "clube": "BSC Young Boys (SUI)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "BOUDAOUI Hicham",
+      "posicao": "MF",
+      "nomeCamisa": "BOUDAOUI",
+      "clube": "OGC Nice (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "AIT-NOURI Rayan",
+      "posicao": "DF",
+      "nomeCamisa": "AIT NOURI",
+      "clube": "Manchester City FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "BENBOT Oussama",
+      "posicao": "GK",
+      "nomeCamisa": "BENBOT",
+      "clube": "USM Alger (ALG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "BELGHALI Ra k",
+      "posicao": "DF",
+      "nomeCamisa": "BELGHALI",
+      "clube": "Hellas Verona FC (ITA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "AMOURA Mohamed",
+      "posicao": "FW",
+      "nomeCamisa": "AMOURA",
+      "clube": "VfL Wolfsburg (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "BENTALEB Nabil",
+      "posicao": "MF",
+      "nomeCamisa": "BENTALEB",
+      "clube": "Lille OSC (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "BOULBINA Adil",
+      "posicao": "FW",
+      "nomeCamisa": "BOULBINA",
+      "clube": "Al Duhail SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "BENSEBAINI Ramy",
+      "posicao": "DF",
+      "nomeCamisa": "BENSEBAINI",
+      "clube": "Borussia Dortmund (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "MAZA Ibrahim",
+      "posicao": "MF",
+      "nomeCamisa": "MAZA",
+      "clube": "Bayer 04 Leverkusen (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "ZIDANE Luca",
+      "posicao": "GK",
+      "nomeCamisa": "ZIDANE",
+      "clube": "Granada CF (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "TITRAOUI Yassine",
+      "posicao": "MF",
+      "nomeCamisa": "TITRAOUI",
+      "clube": "Sporting Charleroi (BEL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "GHEDJEMIS Fares",
+      "posicao": "FW",
+      "nomeCamisa": "GHEDJEMIS",
+      "clube": "Frosinone (ITA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "CHERGUI Samir",
+      "posicao": "DF",
+      "nomeCamisa": "CHERGUI",
+      "clube": "Paris FC (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

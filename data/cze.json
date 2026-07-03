@@ -1,0 +1,475 @@
+{
+  "pais": "Czechia",
+  "codigo": "CZE",
+  "tecnico": "KOUBEK Miroslav",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "KOVAR Matej",
+      "posicao": "GK",
+      "nomeCamisa": "KOVÁŘ",
+      "clube": "PSV Eindhoven (NED)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "ZIMA David",
+      "posicao": "DF",
+      "nomeCamisa": "ZIMA",
+      "clube": "SK Slavia Praha (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "HOLES Tomas",
+      "posicao": "DF",
+      "nomeCamisa": "HOLEŠ",
+      "clube": "SK Slavia Praha (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "HRANAC Robin",
+      "posicao": "DF",
+      "nomeCamisa": "HRANÁČ",
+      "clube": "TSG Hoffenheim (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "COUFAL Vladimir",
+      "posicao": "DF",
+      "nomeCamisa": "COUFAL",
+      "clube": "TSG Hoffenheim (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "CHALOUPEK Stepan",
+      "posicao": "DF",
+      "nomeCamisa": "CHALOUPEK",
+      "clube": "SK Slavia Praha (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "KREJCI Ladislav",
+      "posicao": "DF",
+      "nomeCamisa": "KREJČÍ",
+      "clube": "Wolverhampton Wanderers FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "DARIDA Vladimir",
+      "posicao": "MF",
+      "nomeCamisa": "DARIDA",
+      "clube": "FC Hradec Králové (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "HLOZEK Adam",
+      "posicao": "FW",
+      "nomeCamisa": "HLOŽEK",
+      "clube": "TSG Hoffenheim (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "SCHICK Patrik",
+      "posicao": "FW",
+      "nomeCamisa": "SCHICK",
+      "clube": "Bayer 04 Leverkusen (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "KUCHTA Jan",
+      "posicao": "FW",
+      "nomeCamisa": "KUCHTA",
+      "clube": "AC Sparta Praha (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "CERV Lukas",
+      "posicao": "MF",
+      "nomeCamisa": "ČERV",
+      "clube": "FC Viktoria Plzeň (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "CHYTIL Mojmir",
+      "posicao": "FW",
+      "nomeCamisa": "CHYTIL",
+      "clube": "SK Slavia Praha (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "JURASEK David",
+      "posicao": "DF",
+      "nomeCamisa": "JURÁSEK",
+      "clube": "SK Slavia Praha (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "SULC Pavel",
+      "posicao": "FW",
+      "nomeCamisa": "ŠULC",
+      "clube": "Olympique Lyonnais (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "STANEK Jindrich",
+      "posicao": "GK",
+      "nomeCamisa": "STANĚK",
+      "clube": "SK Slavia Praha (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "PROVOD Lukas",
+      "posicao": "MF",
+      "nomeCamisa": "PROVOD",
+      "clube": "SK Slavia Praha (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "SADILEK Michal",
+      "posicao": "MF",
+      "nomeCamisa": "SADÍLEK",
+      "clube": "SK Slavia Praha (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "CHORY Tomas",
+      "posicao": "FW",
+      "nomeCamisa": "CHORÝ",
+      "clube": "SK Slavia Praha (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "ZELENY Jaroslav",
+      "posicao": "DF",
+      "nomeCamisa": "ZELENÝ",
+      "clube": "AC Sparta Praha (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "DOUDERA David",
+      "posicao": "DF",
+      "nomeCamisa": "DOUDĚRA",
+      "clube": "SK Slavia Praha (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "SOUCEK Tomas",
+      "posicao": "MF",
+      "nomeCamisa": "SOUČEK",
+      "clube": "West Ham United FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "HORNICEK Lukas",
+      "posicao": "GK",
+      "nomeCamisa": "HORNÍČEK",
+      "clube": "SC Braga (POR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "SOJKA Alexandr",
+      "posicao": "MF",
+      "nomeCamisa": "SOJKA",
+      "clube": "FC Viktoria Plzeň (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "SOCHUREK Hugo",
+      "posicao": "MF",
+      "nomeCamisa": "SOCHŮREK",
+      "clube": "AC Sparta Praha (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "VISINSKY Denis",
+      "posicao": "FW",
+      "nomeCamisa": "VIŠINSKÝ",
+      "clube": "FC Viktoria Plzeň (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

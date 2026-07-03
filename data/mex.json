@@ -1,0 +1,475 @@
+{
+  "pais": "Mexico",
+  "codigo": "MEX",
+  "tecnico": "AGUIRRE Javier",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "RANGEL Raul",
+      "posicao": "GK",
+      "nomeCamisa": "R. RANGEL",
+      "clube": "CD Guadalajara (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "SANCHEZ Jorge",
+      "posicao": "DF",
+      "nomeCamisa": "J. SÁNCHEZ",
+      "clube": "PAOK Saloniki (GRE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "MONTES Cesar",
+      "posicao": "DF",
+      "nomeCamisa": "C. MONTES",
+      "clube": "FC Lokomotiv Moscow (RUS)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "ALVAREZ Edson",
+      "posicao": "DF",
+      "nomeCamisa": "E. ÁLVAREZ",
+      "clube": "Fenerbahçe SK (TUR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "VASQUEZ Johan",
+      "posicao": "DF",
+      "nomeCamisa": "J. VÁSQUEZ",
+      "clube": "Genoa CFC (ITA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "LIRA Erik",
+      "posicao": "MF",
+      "nomeCamisa": "E. LIRA",
+      "clube": "CF Cruz Azul (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "ROMO Luis",
+      "posicao": "MF",
+      "nomeCamisa": "L. ROMO",
+      "clube": "CD Guadalajara (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "FIDALGO Alvaro",
+      "posicao": "MF",
+      "nomeCamisa": "FIDALGO",
+      "clube": "Real Betis (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "JIMENEZ Raul",
+      "posicao": "FW",
+      "nomeCamisa": "RAÚL",
+      "clube": "Fulham FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "VEGA Alexis",
+      "posicao": "FW",
+      "nomeCamisa": "A. VEGA",
+      "clube": "Deportivo Toluca FC (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "GIMENEZ Santiago",
+      "posicao": "FW",
+      "nomeCamisa": "S. GIMENEZ",
+      "clube": "AC Milan (ITA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "ACEVEDO Carlos",
+      "posicao": "GK",
+      "nomeCamisa": "C. ACEVEDO",
+      "clube": "Club Santos Laguna (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "OCHOA Guillermo",
+      "posicao": "GK",
+      "nomeCamisa": "G. OCHOA",
+      "clube": "AEL Limassol (CYP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "GONZALEZ Armando",
+      "posicao": "FW",
+      "nomeCamisa": "A. GONZÁLEZ",
+      "clube": "CD Guadalajara (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "REYES Israel",
+      "posicao": "DF",
+      "nomeCamisa": "I. REYES",
+      "clube": "Club América (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "QUINONES Julian",
+      "posicao": "FW",
+      "nomeCamisa": "J. QUIÑONES",
+      "clube": "Al Qadsiah FC (KSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "PINEDA Orbelin",
+      "posicao": "MF",
+      "nomeCamisa": "ORBELÍN",
+      "clube": "AEK Athens (GRE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "VARGAS Obed",
+      "posicao": "MF",
+      "nomeCamisa": "O. VARGAS",
+      "clube": "Atlético De Madrid (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "MORA Gilberto",
+      "posicao": "MF",
+      "nomeCamisa": "G. MORA",
+      "clube": "Club Tijuana (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "CHAVEZ Mateo",
+      "posicao": "DF",
+      "nomeCamisa": "M. CHÁVEZ",
+      "clube": "AZ Alkmaar (NED)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "HUERTA Cesar",
+      "posicao": "FW",
+      "nomeCamisa": "C. HUERTA",
+      "clube": "RSC Anderlecht (BEL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "MARTINEZ Guillermo",
+      "posicao": "FW",
+      "nomeCamisa": "G. MARTÍNEZ",
+      "clube": "Pumas UNAM (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "GALLARDO Jesus",
+      "posicao": "DF",
+      "nomeCamisa": "J. GALLARDO",
+      "clube": "Deportivo Toluca FC (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "CHAVEZ Luis",
+      "posicao": "MF",
+      "nomeCamisa": "L. CHÁVEZ",
+      "clube": "FC Dynamo Moscow (RUS)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "ALVARADO Roberto",
+      "posicao": "FW",
+      "nomeCamisa": "R. ALVARADO",
+      "clube": "CD Guadalajara (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "GUTIERREZ Brian",
+      "posicao": "MF",
+      "nomeCamisa": "B. GUTIÉRREZ",
+      "clube": "CD Guadalajara (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

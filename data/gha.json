@@ -1,0 +1,475 @@
+{
+  "pais": "Ghana",
+  "codigo": "GHA",
+  "tecnico": "CARLOS QUEIROZ",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "ZIGI Lawrence Ati",
+      "posicao": "GK",
+      "nomeCamisa": "ZIGI",
+      "clube": "FC St. Gallen (SUI)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "SEIDU Alidu",
+      "posicao": "DF",
+      "nomeCamisa": "ALIDU SEIDU",
+      "clube": "Stade Rennais FC (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "YIRENKYI Caleb",
+      "posicao": "MF",
+      "nomeCamisa": "YIRENKYI",
+      "clube": "FC Nordsjælland (DEN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "ADJETEY Jonas",
+      "posicao": "DF",
+      "nomeCamisa": "ADJETEY",
+      "clube": "VfL Wolfsburg (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "PARTEY Thomas",
+      "posicao": "MF",
+      "nomeCamisa": "PARTEY",
+      "clube": "Villarreal CF (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "MUMIN Abdul",
+      "posicao": "DF",
+      "nomeCamisa": "A. MUMIN",
+      "clube": "Rayo Vallecano (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "FATAWU Abdul",
+      "posicao": "FW",
+      "nomeCamisa": "A. FATAWU",
+      "clube": "Leicester City FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "SIBO Kwasi",
+      "posicao": "MF",
+      "nomeCamisa": "SIBO",
+      "clube": "Real Oviedo (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "AYEW Jordan",
+      "posicao": "FW",
+      "nomeCamisa": "J. AYEW",
+      "clube": "Leicester City FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "THOMAS-ASANTE Brandon",
+      "posicao": "FW",
+      "nomeCamisa": "ASANTE",
+      "clube": "Coventry City FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "SEMENYO Antoine",
+      "posicao": "MF",
+      "nomeCamisa": "SEMENYO",
+      "clube": "Manchester City FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "ANANG Joseph",
+      "posicao": "GK",
+      "nomeCamisa": "ANANG",
+      "clube": "St Patrick's Athletic FC (IRL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "BONSU BAAH Christopher",
+      "posicao": "FW",
+      "nomeCamisa": "BONSU BAAH",
+      "clube": "Al Qadsiah FC (KSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "MENSAH Gideon",
+      "posicao": "DF",
+      "nomeCamisa": "MENSAH",
+      "clube": "AJ Auxerre (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "OWUSU Elisha",
+      "posicao": "MF",
+      "nomeCamisa": "OWUSU",
+      "clube": "AJ Auxerre (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "ASARE Benjamin",
+      "posicao": "GK",
+      "nomeCamisa": "B. ASARE",
+      "clube": "Hearts Of Oak SC (GHA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "RAHMAN Baba",
+      "posicao": "DF",
+      "nomeCamisa": "BABA",
+      "clube": "PAOK Saloniki (GRE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "OPOKU Jerome",
+      "posicao": "DF",
+      "nomeCamisa": "OPOKU",
+      "clube": "Başakşehir FK (TUR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "WILLIAMS Inaki",
+      "posicao": "FW",
+      "nomeCamisa": "WILLIAMS",
+      "clube": "Athletic Club (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "BOAKYE Augustine",
+      "posicao": "MF",
+      "nomeCamisa": "BOAKYE",
+      "clube": "AS Saint-Etienne (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "OPPONG Kojo Peprah",
+      "posicao": "DF",
+      "nomeCamisa": "OPPONG",
+      "clube": "OGC Nice (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "SULEMANA Kamaldeen",
+      "posicao": "FW",
+      "nomeCamisa": "KAMALDEEN",
+      "clube": "Atalanta Bergamo (ITA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "LUCKASSEN Derrick",
+      "posicao": "DF",
+      "nomeCamisa": "LUCKASSEN",
+      "clube": "Pafos FC (CYP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "NUAMAH Ernest",
+      "posicao": "FW",
+      "nomeCamisa": "NUAMAH",
+      "clube": "Olympique Lyonnais (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "ADU Prince",
+      "posicao": "FW",
+      "nomeCamisa": "PRINCE",
+      "clube": "FC Viktoria Plzeň (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "SENAYA Marvin",
+      "posicao": "DF",
+      "nomeCamisa": "SENEYA",
+      "clube": "AJ Auxerre (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

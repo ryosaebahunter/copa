@@ -1,0 +1,475 @@
+{
+  "pais": "Congo DR",
+  "codigo": "COD",
+  "tecnico": "DESABRE Sebastien",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "MPASI Lionel",
+      "posicao": "GK",
+      "nomeCamisa": "MPASI",
+      "clube": "Le Havre AC (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "WAN-BISSAKA Aaron",
+      "posicao": "DF",
+      "nomeCamisa": "WAN BISSAKA",
+      "clube": "West Ham United FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "KAPUADI Steve",
+      "posicao": "DF",
+      "nomeCamisa": "KAPUADI",
+      "clube": "Widzew Łódź (POL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "TUANZEBE Axel",
+      "posicao": "DF",
+      "nomeCamisa": "TUANZEBE",
+      "clube": "Burnley FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "BATUBINSIKA Dylan",
+      "posicao": "DF",
+      "nomeCamisa": "BATUBINSIKA",
+      "clube": "AEL FC (GRE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "MUKAU Ngalayel",
+      "posicao": "MF",
+      "nomeCamisa": "MUKAU",
+      "clube": "Lille OSC (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "MBUKU Nathanael",
+      "posicao": "MF",
+      "nomeCamisa": "MBUKU",
+      "clube": "Montpellier HSC (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "MOUTOUSSAMY Samuel",
+      "posicao": "MF",
+      "nomeCamisa": "MOUTOUSSAMY",
+      "clube": "Atromitos FC (GRE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "CIPENGA Brian",
+      "posicao": "FW",
+      "nomeCamisa": "CIPENGA",
+      "clube": "CD Castellón (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "BONGONDA Theo",
+      "posicao": "MF",
+      "nomeCamisa": "BONGONDA",
+      "clube": "FC Spartak Moscow (RUS)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "KAKUTA Gael",
+      "posicao": "FW",
+      "nomeCamisa": "KAKUTA",
+      "clube": "AEL FC (GRE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "KAYEMBE Joris",
+      "posicao": "DF",
+      "nomeCamisa": "J. KAYEMBE",
+      "clube": "KRC Genk (BEL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "ELIA Meschack",
+      "posicao": "FW",
+      "nomeCamisa": "MESCHACK",
+      "clube": "Alanyaspor (TUR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "SADIKI Noah",
+      "posicao": "MF",
+      "nomeCamisa": "SADIKI",
+      "clube": "Sunderland AFC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "TSHIBOLA Aaron",
+      "posicao": "MF",
+      "nomeCamisa": "TSHIBOLA",
+      "clube": "Kilmarnock FC (SCO)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "FAYULU Timothy",
+      "posicao": "GK",
+      "nomeCamisa": "FAYULU",
+      "clube": "FC Noah (ARM)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "BAKAMBU Cedric",
+      "posicao": "FW",
+      "nomeCamisa": "BAKAMBU",
+      "clube": "Real Betis (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "PICKEL Charles",
+      "posicao": "MF",
+      "nomeCamisa": "PICKEL",
+      "clube": "RCD Espanyol (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "MAYELE Fiston",
+      "posicao": "FW",
+      "nomeCamisa": "MAYELE",
+      "clube": "Pyramids FC (EGY)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "WISSA Yoane",
+      "posicao": "FW",
+      "nomeCamisa": "WISSA",
+      "clube": "Newcastle United FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "EPOLO Matthieu",
+      "posicao": "GK",
+      "nomeCamisa": "EPOLO",
+      "clube": "Standard Liège (BEL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "MBEMBA Chancel",
+      "posicao": "DF",
+      "nomeCamisa": "MBEMBA",
+      "clube": "Lille OSC (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "BANZA Simon",
+      "posicao": "FW",
+      "nomeCamisa": "BANZA",
+      "clube": "Al Jazira (UAE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "KALULU Gedeon",
+      "posicao": "DF",
+      "nomeCamisa": "KALULU",
+      "clube": "Aris Limassol FC (CYP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "KAYEMBE Edo",
+      "posicao": "MF",
+      "nomeCamisa": "E. KAYEMBE",
+      "clube": "Watford FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "MASUAKU Arthur",
+      "posicao": "DF",
+      "nomeCamisa": "MASUAKU",
+      "clube": "RC Lens (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,475 @@
+{
+  "pais": "Uruguay",
+  "codigo": "URU",
+  "tecnico": "BIELSA Marcelo",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "ROCHET Sergio",
+      "posicao": "GK",
+      "nomeCamisa": "S. ROCHET",
+      "clube": "SC Internacional (BRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "GIMENEZ Jose Maria",
+      "posicao": "DF",
+      "nomeCamisa": "J.M. GIMÉNEZ",
+      "clube": "Atlético De Madrid (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "CACERES Sebastian",
+      "posicao": "DF",
+      "nomeCamisa": "S. CACERES",
+      "clube": "Club América (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "ARAUJO Ronald",
+      "posicao": "DF",
+      "nomeCamisa": "R. ARAUJO",
+      "clube": "FC Barcelona (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "UGARTE Manuel",
+      "posicao": "MF",
+      "nomeCamisa": "M. UGARTE",
+      "clube": "Manchester United FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "BENTANCUR Rodrigo",
+      "posicao": "MF",
+      "nomeCamisa": "R. BENTANCUR",
+      "clube": "Tottenham Hotspur FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "DE LA CRUZ Nicolas",
+      "posicao": "MF",
+      "nomeCamisa": "N. DE LA CRUZ",
+      "clube": "CR Flamengo (BRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "VALVERDE Federico",
+      "posicao": "MF",
+      "nomeCamisa": "F. VALVERDE",
+      "clube": "Real Madrid C. F. (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "NUNEZ Darwin",
+      "posicao": "FW",
+      "nomeCamisa": "D. NUÑEZ",
+      "clube": "Al Hilal SC (KSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "DE ARRASCAETA Giorgian",
+      "posicao": "MF",
+      "nomeCamisa": "G. DE ARRASCAETA",
+      "clube": "CR Flamengo (BRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "PELLISTRI Facundo",
+      "posicao": "FW",
+      "nomeCamisa": "F. PELLISTRI",
+      "clube": "Panathinaikos FC (GRE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "MELE Santiago",
+      "posicao": "GK",
+      "nomeCamisa": "S. MELE",
+      "clube": "CF Monterrey (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "VARELA Guillermo",
+      "posicao": "DF",
+      "nomeCamisa": "G. VARELA",
+      "clube": "CR Flamengo (BRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "CANOBBIO Agustin",
+      "posicao": "MF",
+      "nomeCamisa": "A. CANOBBIO",
+      "clube": "Fluminense FC (BRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "MARTINEZ Emiliano",
+      "posicao": "MF",
+      "nomeCamisa": "E. MARTINEZ",
+      "clube": "SE Palmeiras (BRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "OLIVERA Mathias",
+      "posicao": "DF",
+      "nomeCamisa": "M. OLIVERA",
+      "clube": "SSC Napoli (ITA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "VINA Matias",
+      "posicao": "DF",
+      "nomeCamisa": "M. VIÑA",
+      "clube": "CA River Plate (ARG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "RODRIGUEZ Brian",
+      "posicao": "FW",
+      "nomeCamisa": "B. RODRIGUEZ",
+      "clube": "Club América (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "AGUIRRE Rodrigo",
+      "posicao": "FW",
+      "nomeCamisa": "R. AGUIRRE",
+      "clube": "Tigres UANL (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "ARAUJO Maxi",
+      "posicao": "MF",
+      "nomeCamisa": "M. ARAUJO",
+      "clube": "Sporting CP (POR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "VINAS Federico",
+      "posicao": "FW",
+      "nomeCamisa": "F. VIÑAS",
+      "clube": "Real Oviedo (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "PIQUEREZ Joaquin",
+      "posicao": "MF",
+      "nomeCamisa": "J. PIQUEREZ",
+      "clube": "SE Palmeiras (BRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "MUSLERA Fernando",
+      "posicao": "GK",
+      "nomeCamisa": "F. MUSLERA",
+      "clube": "Estudiantes LP (ARG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "BUENO Santiago",
+      "posicao": "DF",
+      "nomeCamisa": "S. BUENO",
+      "clube": "Wolverhampton Wanderers FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "SANABRIA Juan Manuel",
+      "posicao": "MF",
+      "nomeCamisa": "J.M. SANABRIA",
+      "clube": "Real Salt Lake (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "ZALAZAR Rodrigo",
+      "posicao": "MF",
+      "nomeCamisa": "R. ZALAZAR",
+      "clube": "SC Braga (POR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

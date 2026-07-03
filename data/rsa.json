@@ -1,0 +1,475 @@
+{
+  "pais": "South Africa",
+  "codigo": "RSA",
+  "tecnico": "BROOS Hugo",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "WILLIAMS Ronwen",
+      "posicao": "GK",
+      "nomeCamisa": "WILLIAMS",
+      "clube": "Mamelodi Sundowns FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "MATULUDI Thabang",
+      "posicao": "DF",
+      "nomeCamisa": "MATULUDI",
+      "clube": "Polokwane City FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "NDAMANE Khulumani",
+      "posicao": "DF",
+      "nomeCamisa": "NDAMANE",
+      "clube": "Mamelodi Sundowns FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "MOKOENA Teboho",
+      "posicao": "MF",
+      "nomeCamisa": "MOKOENA",
+      "clube": "Mamelodi Sundowns FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "MBATHA Thalente",
+      "posicao": "MF",
+      "nomeCamisa": "MBATHA",
+      "clube": "Orlando Pirates FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "MODIBA Aubrey",
+      "posicao": "DF",
+      "nomeCamisa": "MODIBA",
+      "clube": "Mamelodi Sundowns FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "APPOLLIS Oswin",
+      "posicao": "FW",
+      "nomeCamisa": "APPOLLIS",
+      "clube": "Orlando Pirates FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "MOREMI Tshepang",
+      "posicao": "FW",
+      "nomeCamisa": "MOREMI",
+      "clube": "Orlando Pirates FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "FOSTER Lyle",
+      "posicao": "FW",
+      "nomeCamisa": "FOSTER",
+      "clube": "Burnley FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "MOFOKENG Relebohile",
+      "posicao": "FW",
+      "nomeCamisa": "MOFOKENG",
+      "clube": "Orlando Pirates FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "ZWANE Themba",
+      "posicao": "MF",
+      "nomeCamisa": "ZWANE",
+      "clube": "Mamelodi Sundowns FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "MASEKO Thapelo",
+      "posicao": "FW",
+      "nomeCamisa": "MASEKO",
+      "clube": "AEL Limassol (CYP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "SITHOLE Sphephelo",
+      "posicao": "MF",
+      "nomeCamisa": "SITHOLE",
+      "clube": "CD Tondela (POR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "MBOKAZI Mbekezeli",
+      "posicao": "DF",
+      "nomeCamisa": "MBOKAZI",
+      "clube": "Chicago Fire FC (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "RAYNERS Iqraam",
+      "posicao": "FW",
+      "nomeCamisa": "RAYNERS",
+      "clube": "Mamelodi Sundowns FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "CHAINE Sipho",
+      "posicao": "GK",
+      "nomeCamisa": "CHAINE",
+      "clube": "Orlando Pirates FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "MAKGOPA Evidence",
+      "posicao": "FW",
+      "nomeCamisa": "MAKGPA",
+      "clube": "Orlando Pirates FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "KABINI Samukele",
+      "posicao": "DF",
+      "nomeCamisa": "KABINI",
+      "clube": "Molde FK (NOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "SIBISI Nkosinathi",
+      "posicao": "DF",
+      "nomeCamisa": "SIBISI",
+      "clube": "Orlando Pirates FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "MUDAU Khuliso",
+      "posicao": "DF",
+      "nomeCamisa": "MUDAU",
+      "clube": "Mamelodi Sundowns FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "OKON Ime",
+      "posicao": "DF",
+      "nomeCamisa": "OKON",
+      "clube": "Hannover 96 (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "GOSS Ricardo",
+      "posicao": "GK",
+      "nomeCamisa": "GOSS",
+      "clube": "Siwelele FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "ADAMS Jayden",
+      "posicao": "MF",
+      "nomeCamisa": "ADAMS",
+      "clube": "Mamelodi Sundowns FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "MAKHANYA Olwethu",
+      "posicao": "DF",
+      "nomeCamisa": "MAKHANYA",
+      "clube": "Philadelphia Union (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "SEBELEBELE Kamogelo",
+      "posicao": "FW",
+      "nomeCamisa": "SEBELEBELE",
+      "clube": "Orlando Pirates FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "CROSS Bradley",
+      "posicao": "DF",
+      "nomeCamisa": "CROSS",
+      "clube": "Kaizer Chiefs FC (RSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

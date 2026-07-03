@@ -1,0 +1,475 @@
+{
+  "pais": "Cabo Verde",
+  "codigo": "CPV",
+  "tecnico": "BUBISTA",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "VOZINHA",
+      "posicao": "GK",
+      "nomeCamisa": "VOZINHA",
+      "clube": "GD Chaves (POR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "STOPIRA",
+      "posicao": "DF",
+      "nomeCamisa": "STOPIRA",
+      "clube": "SCU Torreense (POR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "DINEY BORGES",
+      "posicao": "DF",
+      "nomeCamisa": "BORGES",
+      "clube": "Al Bataeh Club (UAE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "PICO LOPES",
+      "posicao": "DF",
+      "nomeCamisa": "LOPES",
+      "clube": "Shamrock Rovers FC (IRL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "LOGAN COSTA",
+      "posicao": "DF",
+      "nomeCamisa": "COSTA",
+      "clube": "Villarreal CF (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "KEVIN PINA",
+      "posicao": "MF",
+      "nomeCamisa": "KEVIN L.",
+      "clube": "FC Krasnodar (RUS)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "JOVANE CABRAL",
+      "posicao": "MF",
+      "nomeCamisa": "JOVANE",
+      "clube": "CF Estrela Da Amadora (POR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "JOAO PAULO",
+      "posicao": "MF",
+      "nomeCamisa": "JOÃO PAULO",
+      "clube": "FC FCSB (ROU)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "GILSON BENCHIMOL",
+      "posicao": "FW",
+      "nomeCamisa": "BENCHIMOL",
+      "clube": "FC Akron Tolyatti (RUS)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "JAMIRO MONTEIRO",
+      "posicao": "MF",
+      "nomeCamisa": "MONTEIRO",
+      "clube": "PEC Zwolle (NED)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "GARRY RODRIGUES",
+      "posicao": "MF",
+      "nomeCamisa": "RODRIGUES",
+      "clube": "Apollon Limassol (CYP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "MARCIO ROSA",
+      "posicao": "GK",
+      "nomeCamisa": "MARCIO",
+      "clube": "PFC Montana (BUL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "SIDNY LOPES CABRAL",
+      "posicao": "DF",
+      "nomeCamisa": "LOPES CABRAL",
+      "clube": "SL Ben ca (POR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "DEROY DUARTE",
+      "posicao": "MF",
+      "nomeCamisa": "D. DUARTE",
+      "clube": "PFC Ludogorets Razgrad (BUL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "LAROS DUARTE",
+      "posicao": "MF",
+      "nomeCamisa": "L. DUARTE",
+      "clube": "Puskás Akadémia FC (HUN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "YANNICK SEMEDO",
+      "posicao": "MF",
+      "nomeCamisa": "Y. SEMEDO",
+      "clube": "SC Farense (POR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "WILLY SEMEDO",
+      "posicao": "MF",
+      "nomeCamisa": "SEMEDO",
+      "clube": "AC Omonia (CYP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "TELMO ARCANJO",
+      "posicao": "MF",
+      "nomeCamisa": "ARCANJO",
+      "clube": "Vitória SC (POR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "DAILON LIVRAMENTO",
+      "posicao": "FW",
+      "nomeCamisa": "LIVRAMENTO",
+      "clube": "Casa Pia AC (POR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "RYAN MENDES",
+      "posicao": "FW",
+      "nomeCamisa": "RYAN",
+      "clube": "Iğdır FK (TUR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "NUNO DA COSTA",
+      "posicao": "MF",
+      "nomeCamisa": "DA COSTA",
+      "clube": "Başakşehir FK (TUR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "STEVEN MOREIRA",
+      "posicao": "DF",
+      "nomeCamisa": "MOREIRA",
+      "clube": "Columbus Crew (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "CJ DOS SANTOS",
+      "posicao": "GK",
+      "nomeCamisa": "DOS SANTOS",
+      "clube": "San Diego FC (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "WAGNER PINA",
+      "posicao": "DF",
+      "nomeCamisa": "WAGNER P.",
+      "clube": "Trabzonspor (TUR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "KELVIN PIRES",
+      "posicao": "DF",
+      "nomeCamisa": "KELVIN",
+      "clube": "SJK (FIN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "HELIO VARELA",
+      "posicao": "MF",
+      "nomeCamisa": "HÉLIO",
+      "clube": "Maccabi Tel-Aviv FC (ISR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

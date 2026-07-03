@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CopaZap</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Sistema de Copa por WhatsApp</p>
+      <h1>🏆 CopaZap</h1>
+      <p>Gerador de seleções, grupos, tabela, abertura, eventos, D6, NPC, VAR, jogadores, pênaltis e súmula. Funciona localmente e no GitHub Pages.</p>
+    </div>
+    <div class="hero-card">
+      <strong>Versão refinada</strong>
+      <span>48/24/16/12 seleções · grupos de 4 · base de elencos local</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="card" id="sec-selecoes">
+      <h2>1. Jogadores e Seleções</h2>
+      <p class="hint">Digite os participantes, um por linha. Escolha o tamanho da Copa e quantas seleções cada jogador humano recebe. O restante vira NPC.</p>
+      <div class="grid three">
+        <label>Quantidade de seleções
+          <select id="totalSelecoes">
+            <option value="48">48 seleções</option>
+            <option value="24">24 seleções</option>
+            <option value="16">16 seleções</option>
+            <option value="12">12 seleções</option>
+          </select>
+        </label>
+        <label>Seleções por jogador
+          <select id="selecoesPorJogador">
+            <option value="1">1 seleção por jogador</option>
+            <option value="2">2 seleções por jogador</option>
+            <option value="3">3 seleções por jogador</option>
+            <option value="4">4 seleções por jogador</option>
+            <option value="6">6 seleções por jogador</option>
+          </select>
+        </label>
+        <label>Participantes humanos
+          <textarea id="participantes" rows="6" placeholder="Marcos&#10;João&#10;Pedro"></textarea>
+        </label>
+      </div>
+      <div class="button-row">
+        <button id="btnSortearSelecoes">🎲 Sortear Seleções</button>
+        <button id="btnCopiarSelecoes">📋 Copiar Seleções</button>
+      </div>
+      <div id="resultadoSelecoes" class="result-grid"></div>
+    </section>
+
+    <section class="card" id="sec-grupos">
+      <h2>2. Gerador de Grupos</h2>
+      <p class="hint">Os grupos sempre têm 4 seleções. 48 gera 12 grupos; 24 gera 6; 16 gera 4; 12 gera 3.</p>
+      <div class="button-row">
+        <button id="btnGerarGrupos">🔀 Sortear Grupos</button>
+        <button id="btnCopiarGrupos">📋 Copiar Grupos</button>
+      </div>
+      <div id="grupos" class="groups"></div>
+    </section>
+
+    <section class="card" id="sec-tabela">
+      <h2>3. Gerador de Tabela</h2>
+      <p class="hint">Gera os confrontos dos grupos. Jogos entre jogadores humanos aparecem antes dos jogos contra NPC.</p>
+      <div class="button-row">
+        <button id="btnGerarTabela">📅 Gerar Tabela</button>
+        <button id="btnCopiarTabela">📋 Copiar Tabela</button>
+      </div>
+      <div id="tabelaJogos" class="table-wrap"></div>
+    </section>
+
+    <section class="card" id="sec-abertura">
+      <h2>4. Abertura da Partida</h2>
+      <p class="hint">Sorteia estádio, clima e quem começa. O jogo tem 6 lances: 3 para cada seleção.</p>
+      <div class="grid three">
+        <label>Seleção A <input id="timeA" placeholder="Brasil" /></label>
+        <label>Seleção B <input id="timeB" placeholder="Japão" /></label>
+        <label>Juiz <input id="juizAbertura" placeholder="Nome do juiz" /></label>
+      </div>
+      <div class="button-row">
+        <button id="btnAbrirPartida">🎙️ Gerar Abertura</button>
+        <button id="btnCopiarAbertura">📋 Copiar Abertura</button>
+      </div>
+      <pre id="aberturaPartida" class="receipt"></pre>
+    </section>
+
+    <section class="card" id="sec-d6">
+      <h2>5. Rolador Oficial D6</h2>
+      <p class="hint">Os campos são opcionais. Se preencher Tipo + Número, o sistema bloqueia repetição da mesma jogada no histórico local.</p>
+      <div class="grid four">
+        <label>Partida <input id="d6Partida" placeholder="Brasil x Japão" /></label>
+        <label>Rodada/Lance <input id="d6Rodada" type="number" min="1" placeholder="1" /></label>
+        <label>Seleção <input id="d6Selecao" placeholder="Brasil" /></label>
+        <label>Jogador/Responsável <input id="d6Jogador" placeholder="Marcos ou NPC" /></label>
+        <label>Juiz <input id="d6Juiz" placeholder="João" /></label>
+        <label>Tipo da jogada
+          <select id="d6Tipo">
+            <option value="">Sem tipo / rolagem simples</option>
+            <option>Ataque</option>
+            <option>Defesa</option>
+            <option>Escanteio</option>
+            <option>Falta Direta</option>
+            <option>Pênalti</option>
+            <option>Lance Especial</option>
+            <option>VAR</option>
+            <option>Empate</option>
+            <option>Outra</option>
+          </select>
+        </label>
+        <label>Número da jogada <input id="d6Numero" type="number" min="1" max="99" placeholder="1 a 99" /></label>
+      </div>
+      <div class="button-row">
+        <button id="btnD6">🎲 Rolar D6</button>
+        <button id="btnCopiarD6">📋 Copiar Comprovante</button>
+      </div>
+      <pre id="resultadoD6" class="receipt"></pre>
+    </section>
+
+    <section class="card" id="sec-eventos">
+      <h2>6. Gerador de Eventos</h2>
+      <p class="hint">A seleção da vez é sempre quem tem o lance a favor. O texto mostra claramente “VEZ DO TIME”. O VAR é o evento 13 e revisa o último lance revisável.</p>
+      <div class="grid four">
+        <label>Partida <input id="evPartida" placeholder="Brasil x Japão" /></label>
+        <label>Rodada/Lance <input id="evRodada" type="number" min="1" placeholder="1" /></label>
+        <label>Seleção da vez <input id="evSelecao" placeholder="Catar" /></label>
+        <label>Adversário <input id="evAdversario" placeholder="Irã" /></label>
+        <label>Juiz <input id="evJuiz" placeholder="Alcides" /></label>
+      </div>
+      <div class="button-row">
+        <button id="btnEvento">🎯 Sortear Evento</button>
+        <button id="btnCopiarEvento">📋 Copiar Evento</button>
+      </div>
+      <pre id="resultadoEvento" class="receipt"></pre>
+      <h3>Tabela de Eventos</h3>
+      <div id="tabelaEventos" class="event-table"></div>
+    </section>
+
+    <section class="card" id="sec-npc">
+      <h2>7. Jogada NPC</h2>
+      <p class="hint">Para seleção controlada pelo sistema. O botão sorteia evento, rola D6 quando precisar e escolhe jogador quando fizer sentido.</p>
+      <div class="grid four">
+        <label>Partida <input id="npcPartida" placeholder="Brasil x Japão" /></label>
+        <label>Rodada/Lance <input id="npcRodada" type="number" min="1" placeholder="1" /></label>
+        <label>Seleção NPC <input id="npcSelecao" placeholder="Japão" /></label>
+        <label>Adversário <input id="npcAdversario" placeholder="Brasil" /></label>
+        <label>Juiz <input id="npcJuiz" placeholder="Nome do juiz" /></label>
+      </div>
+      <div class="button-row">
+        <button id="btnNPC">🤖 Gerar Jogada NPC</button>
+        <button id="btnCopiarNPC">📋 Copiar Jogada NPC</button>
+      </div>
+      <pre id="resultadoNPC" class="receipt"></pre>
+    </section>
+
+    <section class="card" id="sec-var">
+      <h2>8. VAR</h2>
+      <p class="hint">O VAR não é acionado manualmente pelo juiz. Ele entra quando o Gerador de Eventos sortear o evento 13. O sistema revisa o último lance revisável da mesma partida.</p>
+      <div class="var-box">
+        <strong>Eventos revisáveis:</strong> Ataque, Escanteio, Falta Direta, Pênalti, Lance Especial e Cartão Vermelho.<br>
+        <strong>Sem lance revisável:</strong> o VAR vira lance neutro e a partida segue.
+      </div>
+    </section>
+
+    <section class="card" id="sec-jogadores">
+      <h2>9. Gerador de Jogadores</h2>
+      <p class="hint">Usa a base local de elencos. Você pode sortear qualquer jogador ou filtrar por goleiro, zagueiro, meia, atacante, ofensivo ou defensivo.</p>
+      <div class="grid four">
+        <label>Seleção
+          <select id="playerSelecao"></select>
+        </label>
+        <label>Filtro de posição
+          <select id="playerFiltro">
+            <option value="ANY">Qualquer jogador</option>
+            <option value="GK">Goleiro</option>
+            <option value="DF">Defensor/Zagueiro</option>
+            <option value="MF">Meia</option>
+            <option value="FW">Atacante</option>
+            <option value="OFENSIVO">Ofensivo (MF/FW)</option>
+            <option value="DEFENSIVO">Defensivo (GK/DF)</option>
+          </select>
+        </label>
+        <label>Motivo
+          <select id="playerMotivo">
+            <option>Gol</option>
+            <option>Assistência</option>
+            <option>Cartão Amarelo</option>
+            <option>Cartão Vermelho</option>
+            <option>Lesão</option>
+            <option>Pênalti</option>
+            <option>Falta Direta</option>
+            <option>Lance Especial</option>
+            <option>Outra</option>
+          </select>
+        </label>
+        <label>Partida <input id="playerPartida" placeholder="opcional" /></label>
+      </div>
+      <div class="button-row">
+        <button id="btnSortearJogador">👤 Sortear Jogador</button>
+        <button id="btnVerElenco">👥 Ver Elenco</button>
+        <button id="btnCopiarJogador">📋 Copiar Jogador</button>
+      </div>
+      <pre id="resultadoJogador" class="receipt"></pre>
+      <div id="elencoBox" class="table-wrap"></div>
+    </section>
+
+    <section class="card" id="sec-penaltis">
+      <h2>10. Disputa de Pênaltis</h2>
+      <p class="hint">Cada cobrança: D6 1–3 perdeu, 4–6 gol. Use 5 cobranças; se empatar, siga em alternadas.</p>
+      <div class="grid four">
+        <label>Partida <input id="penPartida" placeholder="Brasil x Japão" /></label>
+        <label>Seleção <input id="penSelecao" placeholder="Brasil" /></label>
+        <label>Cobrança nº <input id="penNumero" type="number" min="1" max="99" value="1" /></label>
+        <label>Cobrador opcional <input id="penJogador" placeholder="sorteie em Gerador de Jogadores" /></label>
+      </div>
+      <div class="button-row">
+        <button id="btnPenalti">🥅 Cobrar Pênalti</button>
+        <button id="btnCopiarPenalti">📋 Copiar Pênalti</button>
+      </div>
+      <pre id="resultadoPenalti" class="receipt"></pre>
+    </section>
+
+    <section class="card" id="sec-historico">
+      <h2>11. Histórico e Súmula</h2>
+      <div class="button-row">
+        <button id="btnAtualizarHistorico">🔄 Atualizar Histórico</button>
+        <button id="btnExportar">⬇️ Exportar JSON</button>
+        <label class="file-label">⬆️ Importar JSON <input id="importarArquivo" type="file" accept="application/json" /></label>
+        <button id="btnLimparHistorico" class="danger">🗑️ Apagar Histórico Local</button>
+      </div>
+      <div id="historico" class="table-wrap"></div>
+      <h3>Súmula rápida</h3>
+      <label>Filtrar por partida <input id="sumulaPartida" placeholder="Brasil x Japão" /></label>
+      <div class="button-row compact">
+        <button id="btnGerarSumula">📜 Gerar Súmula</button>
+        <button id="btnCopiarSumula">📋 Copiar Súmula</button>
+      </div>
+      <pre id="sumula" class="receipt"></pre>
+    </section>
+  </main>
+
+  <footer>CopaZap · dados salvos no navegador via localStorage · pronto para GitHub Pages</footer>
+  <script src="js/database.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

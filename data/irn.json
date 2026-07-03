@@ -1,0 +1,475 @@
+{
+  "pais": "IR Iran",
+  "codigo": "IRN",
+  "tecnico": "GHALEHNOY Amir",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "BEIRANVAND Alireza",
+      "posicao": "GK",
+      "nomeCamisa": "BEIRANVAND",
+      "clube": "Tractor Sazi Tabriz FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "HARDANI Saleh",
+      "posicao": "DF",
+      "nomeCamisa": "SALEH",
+      "clube": "Esteghlal Tehran FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "HAJISAFI Ehsan",
+      "posicao": "DF",
+      "nomeCamisa": "E. HAJISAFI",
+      "clube": "Sepahan SC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "KHALILZADEH Shoja",
+      "posicao": "DF",
+      "nomeCamisa": "SHOJA",
+      "clube": "Tractor Sazi Tabriz FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "MOHAMMADI Milad",
+      "posicao": "DF",
+      "nomeCamisa": "M. MOHAMMADI",
+      "clube": "Persepolis FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "EZATOLAHI Saeid",
+      "posicao": "MF",
+      "nomeCamisa": "S. EZATOLAHI",
+      "clube": "Shabab Al Ahli Club (UAE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "JAHANBAKHSH Alireza",
+      "posicao": "MF",
+      "nomeCamisa": "A. JAHANBAKHSH",
+      "clube": "FCV Dender EH (BEL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "MOHEBBI Mohammad",
+      "posicao": "MF",
+      "nomeCamisa": "M. MOHEBBI",
+      "clube": "FC Rostov (RUS)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "TAREMI Mehdi",
+      "posicao": "FW",
+      "nomeCamisa": "TAREMI",
+      "clube": "Olympiacos FC (GRE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "GHAYEDI Mehdi",
+      "posicao": "FW",
+      "nomeCamisa": "MEHDI GHAYEDI",
+      "clube": "Al Nasr SC (UAE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "ALIPOUR Ali",
+      "posicao": "FW",
+      "nomeCamisa": "A. ALIPOUR",
+      "clube": "Persepolis FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "NIAZMAND Payam",
+      "posicao": "GK",
+      "nomeCamisa": "PAYAM",
+      "clube": "Persepolis FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "KANANI Hossein",
+      "posicao": "DF",
+      "nomeCamisa": "KANANI",
+      "clube": "Persepolis FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "GHODDOS Saman",
+      "posicao": "MF",
+      "nomeCamisa": "GHODDOS",
+      "clube": "Al Ittihad Kalba SCC (UAE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "CHESHMI Roozbeh",
+      "posicao": "MF",
+      "nomeCamisa": "ROOZBEH",
+      "clube": "Esteghlal Tehran FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "TORABI Mehdi",
+      "posicao": "MF",
+      "nomeCamisa": "M. TORABI",
+      "clube": "Tractor Sazi Tabriz FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "YOUSEFI Arya",
+      "posicao": "DF",
+      "nomeCamisa": "ARYA",
+      "clube": "Sepahan SC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "HOSSEINZADEH Amirhossein",
+      "posicao": "FW",
+      "nomeCamisa": "AMIRHOSSEIN",
+      "clube": "Tractor Sazi Tabriz FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "NEMATI Ali",
+      "posicao": "DF",
+      "nomeCamisa": "ALI",
+      "clube": "Foolad Khuzestan FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "MOGHANLOO Shahriyar",
+      "posicao": "FW",
+      "nomeCamisa": "SHAHRIYAR",
+      "clube": "Al Ittihad Kalba SCC (UAE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "GHORBANI Mohammad",
+      "posicao": "MF",
+      "nomeCamisa": "MOHAMMAD",
+      "clube": "Al Wahda SC (UAE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "HOSSEINI Hossein",
+      "posicao": "GK",
+      "nomeCamisa": "HOSSEINI",
+      "clube": "Sepahan SC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "REZAEIAN Ramin",
+      "posicao": "DF",
+      "nomeCamisa": "RAMIN",
+      "clube": "Foolad Khuzestan FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "DARGAHI Dennis",
+      "posicao": "FW",
+      "nomeCamisa": "DARGAHI",
+      "clube": "Standard Liège (BEL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "IRI Danial",
+      "posicao": "DF",
+      "nomeCamisa": "DANIAL",
+      "clube": "Malavan Anzali FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "RAZAGHINIA Amirmohammad",
+      "posicao": "MF",
+      "nomeCamisa": "RAZAGH",
+      "clube": "Esteghlal Tehran FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

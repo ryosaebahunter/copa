@@ -1,0 +1,475 @@
+{
+  "pais": "Iraq",
+  "codigo": "IRQ",
+  "tecnico": "ARNOLD Graham",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "FAHAD TALIB",
+      "posicao": "GK",
+      "nomeCamisa": "FAHAD",
+      "clube": "Al Talaba SC (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "REBIN SULAKA",
+      "posicao": "DF",
+      "nomeCamisa": "REBIN",
+      "clube": "Port FC (THA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "HUSSEIN ALI",
+      "posicao": "DF",
+      "nomeCamisa": "HUSSEIN",
+      "clube": "Pogoń Szczecin (POL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "ZAID TAHSEEN",
+      "posicao": "DF",
+      "nomeCamisa": "ZAID T.",
+      "clube": "Pakhtakor Tashkent FK (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "AKAM HASHIM",
+      "posicao": "DF",
+      "nomeCamisa": "AKAM",
+      "clube": "Al Zawra'a SC (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "MUNAF YOUNUS",
+      "posicao": "DF",
+      "nomeCamisa": "MUNAF",
+      "clube": "Al Shorta SC (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "YOUSSEF AMYN",
+      "posicao": "MF",
+      "nomeCamisa": "YOUSSEF",
+      "clube": "AEK Larnaca FC (CYP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "IBRAHIM BAYESH",
+      "posicao": "MF",
+      "nomeCamisa": "IBRAHIM",
+      "clube": "Al Dhafra SCC (UAE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "ALI ALHAMADI",
+      "posicao": "FW",
+      "nomeCamisa": "AL-HAMADI",
+      "clube": "Luton Town FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "MOHANAD ALI",
+      "posicao": "FW",
+      "nomeCamisa": "MOHANAD",
+      "clube": "Dibba FC (UAE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "AHMED QASEM",
+      "posicao": "FW",
+      "nomeCamisa": "AHMED Q.",
+      "clube": "Nashville SC (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "JALAL HASSAN",
+      "posicao": "GK",
+      "nomeCamisa": "JALAL",
+      "clube": "Al Zawra'a SC (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "ALI YOUSIF",
+      "posicao": "FW",
+      "nomeCamisa": "ALI Y.",
+      "clube": "Al Talaba SC (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "ZIDANE IQBAL",
+      "posicao": "MF",
+      "nomeCamisa": "Z. IQBAL",
+      "clube": "FC Utrecht (NED)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "AHMED MAKNAZI",
+      "posicao": "DF",
+      "nomeCamisa": "AHMED H.",
+      "clube": "Al Karma SC (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "AMIR ALAMMARI",
+      "posicao": "MF",
+      "nomeCamisa": "AL-AMMARI",
+      "clube": "KS Cracovia (POL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "ALI JASIM",
+      "posicao": "FW",
+      "nomeCamisa": "ALI J.",
+      "clube": "Al Najmah SC (KSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "AYMEN HUSSEIN",
+      "posicao": "FW",
+      "nomeCamisa": "AYMEN",
+      "clube": "Al Karma SC (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "KEVIN YAKOB",
+      "posicao": "MF",
+      "nomeCamisa": "K. YAKOB",
+      "clube": "Aarhus GF (DEN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "AIMAR SHER",
+      "posicao": "MF",
+      "nomeCamisa": "AIMAR",
+      "clube": "Sarpsborg 08 FF (NOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "MARKO FARJI",
+      "posicao": "FW",
+      "nomeCamisa": "MARKO",
+      "clube": "Venezia FC (ITA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "AHMED BASIL",
+      "posicao": "GK",
+      "nomeCamisa": "AHMED B.",
+      "clube": "Al Shorta SC (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "MERCHAS DOSKI",
+      "posicao": "DF",
+      "nomeCamisa": "DOSKI",
+      "clube": "FC Viktoria Plzeň (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "ZAID ISMAEL",
+      "posicao": "MF",
+      "nomeCamisa": "ZAID I.",
+      "clube": "Al Talaba SC (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "MUSTAFA SAADOON",
+      "posicao": "DF",
+      "nomeCamisa": "MUSTAFA",
+      "clube": "Al Shorta SC (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "FRANS PUTROS",
+      "posicao": "DF",
+      "nomeCamisa": "FRANS",
+      "clube": "Persib Bandung (IDN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,475 @@
+{
+  "pais": "Qatar",
+  "codigo": "QAT",
+  "tecnico": "LOPETEGUI Julen",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "MAHMOUD ABUNADA",
+      "posicao": "GK",
+      "nomeCamisa": "ABUNADA",
+      "clube": "Al Rayyan SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "PEDRO MIGUEL",
+      "posicao": "DF",
+      "nomeCamisa": "PEDRO",
+      "clube": "Al Sadd SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "LUCAS MENDES",
+      "posicao": "DF",
+      "nomeCamisa": "L.MENDES",
+      "clube": "Al Wakrah SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "ISSA LAYE",
+      "posicao": "DF",
+      "nomeCamisa": "GUEYE",
+      "clube": "Al Arabi SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "JASSEM GABER",
+      "posicao": "DF",
+      "nomeCamisa": "JASSEM",
+      "clube": "Al Rayyan SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "ABDULAZIZ HATEM",
+      "posicao": "MF",
+      "nomeCamisa": "A. AZIZ",
+      "clube": "Al Rayyan SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "AHMED ALAAELDIN",
+      "posicao": "FW",
+      "nomeCamisa": "ALAAELDIN",
+      "clube": "Al Rayyan SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "EDMILSON JUNIOR",
+      "posicao": "FW",
+      "nomeCamisa": "EDMILSON JR.",
+      "clube": "Al Duhail SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "MOHAMMED MUNTARI",
+      "posicao": "FW",
+      "nomeCamisa": "MUNTARI",
+      "clube": "Al Gharafa SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "HASSAN ALHAYDOS",
+      "posicao": "FW",
+      "nomeCamisa": "ALHAYDOS",
+      "clube": "Al Sadd SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "AKRAM AFIF",
+      "posicao": "FW",
+      "nomeCamisa": "AFIF",
+      "clube": "Al Sadd SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "KARIM BOUDIAF",
+      "posicao": "MF",
+      "nomeCamisa": "KARIM",
+      "clube": "Al Duhail SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "AYOUB ALOUI",
+      "posicao": "DF",
+      "nomeCamisa": "AYOUB",
+      "clube": "Al Gharafa SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "HOMAM AHMED",
+      "posicao": "DF",
+      "nomeCamisa": "HOMAM",
+      "clube": "Cultural Leonesa (ESP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "YUSUF ABDURISAG",
+      "posicao": "FW",
+      "nomeCamisa": "YUSUF",
+      "clube": "Al Wakrah SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "BOUALEM KHOUKHI",
+      "posicao": "DF",
+      "nomeCamisa": "KHOUKHI",
+      "clube": "Al Sadd SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "AHMED ALGANEHI",
+      "posicao": "MF",
+      "nomeCamisa": "A. ALGANEHI",
+      "clube": "Al Gharafa SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "SULTAN ALBRAKE",
+      "posicao": "DF",
+      "nomeCamisa": "SULTAN",
+      "clube": "Al Duhail SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "ALMOEZ ALI",
+      "posicao": "FW",
+      "nomeCamisa": "ALMOEZ",
+      "clube": "Al Duhail SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "AHMED FATHY",
+      "posicao": "MF",
+      "nomeCamisa": "A. FATHY",
+      "clube": "Al Arabi SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "SALAH ZAKARIA",
+      "posicao": "GK",
+      "nomeCamisa": "SALAH",
+      "clube": "Al Duhail SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "MESHAAL BARSHAM",
+      "posicao": "GK",
+      "nomeCamisa": "BARSHAM",
+      "clube": "Al Sadd SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "ASSIM MADIBO",
+      "posicao": "MF",
+      "nomeCamisa": "MADIBO",
+      "clube": "Al Wakrah SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "TAHSIN MOHAMMED",
+      "posicao": "FW",
+      "nomeCamisa": "TAHSIN",
+      "clube": "Al Duhail SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "ALHASHMI ALHUSSEIN",
+      "posicao": "DF",
+      "nomeCamisa": "ALHASHMI",
+      "clube": "Al Arabi SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "MOHAMED MANAI",
+      "posicao": "FW",
+      "nomeCamisa": "MANAI",
+      "clube": "Al Shamal SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

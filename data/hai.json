@@ -1,0 +1,475 @@
+{
+  "pais": "Haiti",
+  "codigo": "HAI",
+  "tecnico": "MIGNE Sebastien",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "PLACIDE Johny",
+      "posicao": "GK",
+      "nomeCamisa": "PLACIDE",
+      "clube": "SC Bastia (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "ARCUS Carlens",
+      "posicao": "DF",
+      "nomeCamisa": "ARCUS",
+      "clube": "Angers SCO (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "THERMONCY Keeto",
+      "posicao": "DF",
+      "nomeCamisa": "THERMONCY",
+      "clube": "BSC Young Boys (SUI)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "ADE Ricardo",
+      "posicao": "DF",
+      "nomeCamisa": "ADE",
+      "clube": "LDU Quito (ECU)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "DELCROIX Hannes",
+      "posicao": "DF",
+      "nomeCamisa": "DELCROIX",
+      "clube": "FC Lugano (SUI)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "SAINTE Carl",
+      "posicao": "MF",
+      "nomeCamisa": "SAINTE",
+      "clube": "El Paso Locomotive FC (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "ETIENNE Derrick",
+      "posicao": "FW",
+      "nomeCamisa": "ETIENNE JR",
+      "clube": "Toronto FC (CAN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "EXPERIENCE Martin",
+      "posicao": "DF",
+      "nomeCamisa": "EXPERIENCE",
+      "clube": "AS Nancy (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "NAZON Duckens",
+      "posicao": "FW",
+      "nomeCamisa": "NAZON",
+      "clube": "Esteghlal Tehran FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "BELLEGARDE Jean-Ricner",
+      "posicao": "MF",
+      "nomeCamisa": "BELLEGARDE",
+      "clube": "Wolverhampton Wanderers FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "DEEDSON Louicius",
+      "posicao": "FW",
+      "nomeCamisa": "LOUICIUS",
+      "clube": "FC Dallas (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "PIERRE Alexandre",
+      "posicao": "GK",
+      "nomeCamisa": "A. PIERRE",
+      "clube": "FC Sochaux-Montbéliard (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "LACROIX Markhus",
+      "posicao": "DF",
+      "nomeCamisa": "LACROIX",
+      "clube": "Colorado Springs Switchbacks FC (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "METUSALA Garven",
+      "posicao": "DF",
+      "nomeCamisa": "METUSALA",
+      "clube": "Colorado Springs Switchbacks FC (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "PROVIDENCE Ruben",
+      "posicao": "FW",
+      "nomeCamisa": "PROVIDENCE",
+      "clube": "Almere City FC (NED)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "JOSEPH Lenny",
+      "posicao": "FW",
+      "nomeCamisa": "JOSEPH",
+      "clube": "Ferencvárosi TC (HUN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "JEAN JACQUES Danley",
+      "posicao": "MF",
+      "nomeCamisa": "JEAN-JACQUES",
+      "clube": "Philadelphia Union (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "ISIDOR Wilson",
+      "posicao": "FW",
+      "nomeCamisa": "ISIDOR",
+      "clube": "Sunderland AFC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "FORTUNE Yassin",
+      "posicao": "FW",
+      "nomeCamisa": "FORTUNE",
+      "clube": "FC Vizela (POR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "PIERROT Frantzdy",
+      "posicao": "FW",
+      "nomeCamisa": "PIERROT",
+      "clube": "Çaykur Rizespor (TUR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "CASIMIR Josue",
+      "posicao": "FW",
+      "nomeCamisa": "CASIMIR",
+      "clube": "AJ Auxerre (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "DUVERNE Jean-Kevin",
+      "posicao": "DF",
+      "nomeCamisa": "DUVERNE",
+      "clube": "KAA Gent (BEL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "DUVERGER Josue",
+      "posicao": "GK",
+      "nomeCamisa": "DUVERGER",
+      "clube": "FC Cosmos Koblenz (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "PAUGAIN Wilguens",
+      "posicao": "DF",
+      "nomeCamisa": "PAUGAIN",
+      "clube": "SV Zulte Waregem (BEL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "SIMON Dominique",
+      "posicao": "MF",
+      "nomeCamisa": "SIMON",
+      "clube": "FC Tatran Prešov (SVK)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "PIERRE Woodensky",
+      "posicao": "MF",
+      "nomeCamisa": "W. PIERRE",
+      "clube": "Violette AC (HAI)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

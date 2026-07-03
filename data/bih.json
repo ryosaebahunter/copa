@@ -1,0 +1,475 @@
+{
+  "pais": "Bosnia And Herzegovina",
+  "codigo": "BIH",
+  "tecnico": "BARBAREZ Sergej",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "VASILJ Nikola",
+      "posicao": "GK",
+      "nomeCamisa": "VASILJ",
+      "clube": "FC St. Pauli (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "MUJAKIC Nihad",
+      "posicao": "DF",
+      "nomeCamisa": "MUJAKIĆ",
+      "clube": "Gaziantep FK (TUR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "HADZIKADUNIC Dennis",
+      "posicao": "DF",
+      "nomeCamisa": "HADŽIKADUNIĆ",
+      "clube": "UC Sampdoria (ITA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "MUHAREMOVIC Tarik",
+      "posicao": "DF",
+      "nomeCamisa": "MUHAREMOVIĆ",
+      "clube": "US Sassuolo (ITA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "KOLASINAC Sead",
+      "posicao": "DF",
+      "nomeCamisa": "KOLAŠINAC",
+      "clube": "Atalanta Bergamo (ITA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "TAHIROVIC Benjamin",
+      "posicao": "MF",
+      "nomeCamisa": "TAHIROVIĆ",
+      "clube": "Brøndby IF (DEN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "DEDIC Amar",
+      "posicao": "DF",
+      "nomeCamisa": "DEDIĆ",
+      "clube": "SL Ben ca (POR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "GIGOVIC Armin",
+      "posicao": "MF",
+      "nomeCamisa": "GIGOVIĆ",
+      "clube": "BSC Young Boys (SUI)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "BAZDAR Samed",
+      "posicao": "FW",
+      "nomeCamisa": "BAŽDAR",
+      "clube": "Jagiellonia Białystok (POL)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "DEMIROVIC Ermedin",
+      "posicao": "FW",
+      "nomeCamisa": "DEMIROVIĆ",
+      "clube": "VfB Stuttgart (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "DZEKO Edin",
+      "posicao": "FW",
+      "nomeCamisa": "DŽEKO",
+      "clube": "FC Schalke 04 (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "JURKAS Mladen",
+      "posicao": "GK",
+      "nomeCamisa": "JURKAS",
+      "clube": "FK Borac Banja Luka (BIH)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "BASIC Ivan",
+      "posicao": "MF",
+      "nomeCamisa": "BAŠIĆ",
+      "clube": "FC Astana (KAZ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "SUNJIC Ivan",
+      "posicao": "MF",
+      "nomeCamisa": "ŠUNJIĆ",
+      "clube": "Pafos FC (CYP)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "MEMIC Amar",
+      "posicao": "MF",
+      "nomeCamisa": "MEMIĆ",
+      "clube": "FC Viktoria Plzeň (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "HADZIAHMETOVIC Amir",
+      "posicao": "MF",
+      "nomeCamisa": "HADŽIAHMETOVIĆ",
+      "clube": "Hull City FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "BURNIC Dzenis",
+      "posicao": "MF",
+      "nomeCamisa": "BURNIĆ",
+      "clube": "Karlsruher SC (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "KATIC Nikola",
+      "posicao": "DF",
+      "nomeCamisa": "KATIĆ",
+      "clube": "FC Schalke 04 (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "ALAJBEGOVIC Kerim",
+      "posicao": "FW",
+      "nomeCamisa": "ALAJBEGOVIĆ",
+      "clube": "FC Red Bull Salzburg (AUT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "BAJRAKTAREVIC Esmir",
+      "posicao": "FW",
+      "nomeCamisa": "BAJRAKTAREVIĆ",
+      "clube": "PSV Eindhoven (NED)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "RADELJIC Stjepan",
+      "posicao": "DF",
+      "nomeCamisa": "RADELJIĆ",
+      "clube": "HNK Rijeka (CRO)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "ZLOMISLIC Martin",
+      "posicao": "GK",
+      "nomeCamisa": "ZLOMISLIĆ",
+      "clube": "HNK Rijeka (CRO)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "TABAKOVIC Haris",
+      "posicao": "FW",
+      "nomeCamisa": "TABAKOVIĆ",
+      "clube": "Borussia Mönchengladbach (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "MALIC Arjan",
+      "posicao": "DF",
+      "nomeCamisa": "MALIĆ",
+      "clube": "SK Sturm Graz (AUT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "LUKIC Jovo",
+      "posicao": "FW",
+      "nomeCamisa": "LUKIĆ",
+      "clube": "Universitatea Cluj (ROU)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "MAHMIC Ermin",
+      "posicao": "MF",
+      "nomeCamisa": "MAHMIĆ",
+      "clube": "FC Slovan Liberec (CZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

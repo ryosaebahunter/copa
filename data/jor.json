@@ -1,0 +1,475 @@
+{
+  "pais": "Jordan",
+  "codigo": "JOR",
+  "tecnico": "SELLAMI Jamal",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "YAZEED ABULAILA",
+      "posicao": "GK",
+      "nomeCamisa": "YAZEED",
+      "clube": "Al Hussein SC (JOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "MOHAMMAD ABUHASHEESH",
+      "posicao": "DF",
+      "nomeCamisa": "ABU HASHEESH",
+      "clube": "Al Karma SC (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "ABDALLAH NASIB",
+      "posicao": "DF",
+      "nomeCamisa": "NASIB",
+      "clube": "Al Zawra'a SC (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "HUSAM ABUDAHAB",
+      "posicao": "DF",
+      "nomeCamisa": "ABU DAHAB",
+      "clube": "Al Faisaly SC (JOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "YAZAN ALARAB",
+      "posicao": "DF",
+      "nomeCamisa": "ALARAB",
+      "clube": "FC Seoul (KOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "AMER JAMOUS",
+      "posicao": "MF",
+      "nomeCamisa": "JAMOUS",
+      "clube": "Al Zawra'a SC (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "MOHAMMAD ABUZRAIQ",
+      "posicao": "FW",
+      "nomeCamisa": "ABU ZRAIQ",
+      "clube": "Raja Casablanca (MAR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "NOOR ALRAWABDEH",
+      "posicao": "MF",
+      "nomeCamisa": "ALRAWABDEH",
+      "clube": "Selangor FC (MAS)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "ALI OLWAN",
+      "posicao": "FW",
+      "nomeCamisa": "OLWAN",
+      "clube": "Al Sailiya SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "MOUSA ALTAMARI",
+      "posicao": "FW",
+      "nomeCamisa": "ALTAMARI",
+      "clube": "Stade Rennais FC (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "ODEH FAKHOURY",
+      "posicao": "FW",
+      "nomeCamisa": "ODEH",
+      "clube": "Pyramids FC (EGY)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "NOUR BANIATEYAH",
+      "posicao": "GK",
+      "nomeCamisa": "BANI ATEYAH",
+      "clube": "Al Faisaly SC (JOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "MAHMOUD ALMARDI",
+      "posicao": "FW",
+      "nomeCamisa": "ALMARDI",
+      "clube": "Al Hussein SC (JOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "RAJAEI AYED",
+      "posicao": "MF",
+      "nomeCamisa": "RAJA'EI",
+      "clube": "Al Hussein SC (JOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "IBRAHIM SADEH",
+      "posicao": "MF",
+      "nomeCamisa": "SA'DEH",
+      "clube": "Al Karma SC (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "MOHAMMAD ABUALNADI",
+      "posicao": "DF",
+      "nomeCamisa": "ABU ALNADI",
+      "clube": "Selangor FC (MAS)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "SALEEM OBAID",
+      "posicao": "DF",
+      "nomeCamisa": "SALEEM",
+      "clube": "Al Hussein SC (JOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "MOHAMMAD ABUGHOUSH",
+      "posicao": "MF",
+      "nomeCamisa": "ABU GHOUSH",
+      "clube": "Al Hussein SC (JOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "SAED ALROSAN",
+      "posicao": "DF",
+      "nomeCamisa": "SA'ED",
+      "clube": "Al Hussein SC (JOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "MOHANNAD ABUTAHA",
+      "posicao": "MF",
+      "nomeCamisa": "ABU TAHA",
+      "clube": "Al-Quwa Al-Jawiya (IRQ)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "NIZAR ALRASHDAN",
+      "posicao": "MF",
+      "nomeCamisa": "NIZAR",
+      "clube": "Qatar SC (QAT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "ABDALLAH ALFAKHORI",
+      "posicao": "GK",
+      "nomeCamisa": "ALFAKHORI",
+      "clube": "Al Wahdat SC (JOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "EHSAN HADDAD",
+      "posicao": "DF",
+      "nomeCamisa": "EHSAN",
+      "clube": "Al Hussein SC (JOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "ALI AZAIZEH",
+      "posicao": "FW",
+      "nomeCamisa": "AZAIZEH",
+      "clube": "Al Shabab FC (KSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "MOHAMMAD ALDAOUD",
+      "posicao": "MF",
+      "nomeCamisa": "ALDAOUD",
+      "clube": "Al Wahdat SC (JOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "ANAS BADAWI",
+      "posicao": "DF",
+      "nomeCamisa": "BADAWI",
+      "clube": "Al Faisaly SC (JOR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

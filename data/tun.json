@@ -1,0 +1,475 @@
+{
+  "pais": "Tunisia",
+  "codigo": "TUN",
+  "tecnico": "RENARD Herve",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "CHAMAKH Mouhib",
+      "posicao": "GK",
+      "nomeCamisa": "CHAMAKH",
+      "clube": "Club Africain (TUN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "ABDI Ali",
+      "posicao": "DF",
+      "nomeCamisa": "ABDI",
+      "clube": "OGC Nice (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "TALBI Montassar",
+      "posicao": "DF",
+      "nomeCamisa": "TALBI",
+      "clube": "FC Lorient (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "REKIK Omar",
+      "posicao": "DF",
+      "nomeCamisa": "REKIK",
+      "clube": "NK Maribor (SVN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "AROUS Adam",
+      "posicao": "DF",
+      "nomeCamisa": "AROUS",
+      "clube": "Kasımpaşa SK (TUR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "BRONN Dylan",
+      "posicao": "DF",
+      "nomeCamisa": "BRONN",
+      "clube": "Servette FC (SUI)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "ACHOURI Elias",
+      "posicao": "FW",
+      "nomeCamisa": "ACHOURI",
+      "clube": "FC København (DEN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "SAAD Elias",
+      "posicao": "FW",
+      "nomeCamisa": "SAAD",
+      "clube": "Hannover 96 (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "MASTOURI Hazem",
+      "posicao": "FW",
+      "nomeCamisa": "MASTOURI",
+      "clube": "FC Dynamo Makhachkala (RUS)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "MEJBRI Hannibal",
+      "posicao": "MF",
+      "nomeCamisa": "HANNIBAL",
+      "clube": "Burnley FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "GHARBI Ismael",
+      "posicao": "MF",
+      "nomeCamisa": "GHARBI",
+      "clube": "FC Augsburg (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "BEN OUANES Mortadha",
+      "posicao": "DF",
+      "nomeCamisa": "BEN OUANES",
+      "clube": "Kasımpaşa SK (TUR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "KHEDIRA Rani",
+      "posicao": "MF",
+      "nomeCamisa": "KHEDIRA",
+      "clube": "1. FC Union Berlin (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "AYARI Khalil",
+      "posicao": "MF",
+      "nomeCamisa": "AYARI",
+      "clube": "Paris Saint-Germain (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "HADJ MAHMOUD Mohamed",
+      "posicao": "MF",
+      "nomeCamisa": "HADJ MAHMOUD",
+      "clube": "FC Lugano (SUI)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "DAHMEN Aymen",
+      "posicao": "GK",
+      "nomeCamisa": "DAHMEN",
+      "clube": "CS Sfaxien (TUN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "SKHIRI Ellyes",
+      "posicao": "MF",
+      "nomeCamisa": "SKHIRI",
+      "clube": "Eintracht Frankfurt (GER)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "ELLOUMI Rayan",
+      "posicao": "FW",
+      "nomeCamisa": "ELLOUMI",
+      "clube": "Vancouver Whitecaps FC (CAN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "CHAOUAT Firas",
+      "posicao": "FW",
+      "nomeCamisa": "CHAOUAT",
+      "clube": "Club Africain (TUN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "VALERY Yan",
+      "posicao": "DF",
+      "nomeCamisa": "VALERY",
+      "clube": "BSC Young Boys (SUI)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "BEN HMIDA Mohamed Amine",
+      "posicao": "DF",
+      "nomeCamisa": "BEN HMIDA",
+      "clube": "Espérance De Tunisie (TUN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "BEN HESSEN Sabri",
+      "posicao": "GK",
+      "nomeCamisa": "BEN HESSEN",
+      "clube": "Étoile Du Sahel (TUN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "NEFFATI Moutaz",
+      "posicao": "DF",
+      "nomeCamisa": "NEFFATI",
+      "clube": "IFK Norrköping FK (SWE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "CHIKHAOUI Raed",
+      "posicao": "DF",
+      "nomeCamisa": "CHIKHAOUI",
+      "clube": "US Monastir (TUN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "SLIMANE Anis",
+      "posicao": "MF",
+      "nomeCamisa": "SLIMANE",
+      "clube": "Norwich City FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "TOUNEKTI Sebastian",
+      "posicao": "MF",
+      "nomeCamisa": "TOUNEKTI",
+      "clube": "Celtic FC (SCO)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,475 @@
+{
+  "pais": "Paraguay",
+  "codigo": "PAR",
+  "tecnico": "ALFARO Gustavo",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "FERNANDEZ Gatito",
+      "posicao": "GK",
+      "nomeCamisa": "FERNÁNDEZ",
+      "clube": "Cerro Porteño (PAR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "VELAZQUEZ Gustavo",
+      "posicao": "DF",
+      "nomeCamisa": "VELÁZQUEZ",
+      "clube": "Cerro Porteño (PAR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "ALDERETE Omar",
+      "posicao": "DF",
+      "nomeCamisa": "ALDERETE",
+      "clube": "Sunderland AFC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "CACERES Juan Jose",
+      "posicao": "DF",
+      "nomeCamisa": "CÁCERES",
+      "clube": "FC Dynamo Moscow (RUS)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "BALBUENA Fabian",
+      "posicao": "DF",
+      "nomeCamisa": "BALBUENA",
+      "clube": "Grêmio FBPA (BRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "ALONSO Junior",
+      "posicao": "DF",
+      "nomeCamisa": "ALONSO",
+      "clube": "Atlético Mineiro (BRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "SOSA Ramon",
+      "posicao": "MF",
+      "nomeCamisa": "SOSA",
+      "clube": "SE Palmeiras (BRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "GOMEZ Diego",
+      "posicao": "MF",
+      "nomeCamisa": "D. GÓMEZ",
+      "clube": "Brighton & Hove Albion FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "SANABRIA Antonio",
+      "posicao": "FW",
+      "nomeCamisa": "SANABRIA",
+      "clube": "US Cremonese (ITA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "ALMIRON Miguel",
+      "posicao": "MF",
+      "nomeCamisa": "ALMIRÓN",
+      "clube": "Atlanta United FC (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "MAURICIO",
+      "posicao": "MF",
+      "nomeCamisa": "MAURICIO",
+      "clube": "SE Palmeiras (BRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "GILL Orlando",
+      "posicao": "GK",
+      "nomeCamisa": "O. GILL",
+      "clube": "CA San Lorenzo (ARG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "CANALE Jose",
+      "posicao": "DF",
+      "nomeCamisa": "CANALE",
+      "clube": "CA Lanús (ARG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "CUBAS Andres",
+      "posicao": "MF",
+      "nomeCamisa": "CUBAS",
+      "clube": "Vancouver Whitecaps FC (CAN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "GOMEZ Gustavo",
+      "posicao": "DF",
+      "nomeCamisa": "G. GÓMEZ",
+      "clube": "SE Palmeiras (BRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "BOBADILLA Damian",
+      "posicao": "MF",
+      "nomeCamisa": "BOBADILLA",
+      "clube": "São Paulo FC (BRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "ROMERO GAMARRA Alejandro",
+      "posicao": "FW",
+      "nomeCamisa": "R. GAMARRA",
+      "clube": "Al Ain FC (UAE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "ARCE Alex",
+      "posicao": "FW",
+      "nomeCamisa": "ARCE",
+      "clube": "CS Independiente Rivadavia (ARG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "ENCISO Julio",
+      "posicao": "FW",
+      "nomeCamisa": "ENCISO",
+      "clube": "RC Strasbourg (FRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "OJEDA Braian",
+      "posicao": "MF",
+      "nomeCamisa": "OJEDA",
+      "clube": "Orlando City SC (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "AVALOS Gabriel",
+      "posicao": "FW",
+      "nomeCamisa": "AVALOS",
+      "clube": "CA Independiente (ARG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "OLVEIRA Gaston",
+      "posicao": "GK",
+      "nomeCamisa": "OLVEIRA",
+      "clube": "Club Olimpia (PAR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "GALARZA Matias",
+      "posicao": "MF",
+      "nomeCamisa": "GALARZA",
+      "clube": "Atlanta United FC (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "CABALLERO Gustavo",
+      "posicao": "MF",
+      "nomeCamisa": "CABALLERO",
+      "clube": "Portsmouth FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "PITTA Isidro",
+      "posicao": "FW",
+      "nomeCamisa": "PITTA",
+      "clube": "Red Bull Bragantino (BRA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "MAIDANA Alexandro",
+      "posicao": "DF",
+      "nomeCamisa": "MAIDANA",
+      "clube": "CA Talleres (ARG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

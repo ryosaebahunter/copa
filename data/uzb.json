@@ -1,0 +1,475 @@
+{
+  "pais": "Uzbekistan",
+  "codigo": "UZB",
+  "tecnico": "CANNAVARO Fabio",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "YUSUPOV Utkir",
+      "posicao": "GK",
+      "nomeCamisa": "YUSUPOV",
+      "clube": "PFC Navbahor Namangan (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "KHUSANOV Abdukodir",
+      "posicao": "DF",
+      "nomeCamisa": "KHUSANOV",
+      "clube": "Manchester City FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "ALIJONOV Khojiakbar",
+      "posicao": "DF",
+      "nomeCamisa": "ALIJONOV",
+      "clube": "Pakhtakor Tashkent FK (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "SAYFIEV Farrukh",
+      "posicao": "DF",
+      "nomeCamisa": "SAYFIEV",
+      "clube": "FK Neftchi Farg'ona (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "ASHURMATOV Rustam",
+      "posicao": "DF",
+      "nomeCamisa": "ASHURMATOV",
+      "clube": "Esteghlal Tehran FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "MOZGOVOY Akmal",
+      "posicao": "MF",
+      "nomeCamisa": "MOZGOVOY",
+      "clube": "Pakhtakor Tashkent FK (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "SHUKUROV Otabek",
+      "posicao": "MF",
+      "nomeCamisa": "SHUKUROV",
+      "clube": "Baniyas Club (UAE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "ISKANDEROV Jamshid",
+      "posicao": "MF",
+      "nomeCamisa": "ISKANDEROV",
+      "clube": "FK Neftchi Farg'ona (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "XAMROBEKOV Odiljon",
+      "posicao": "MF",
+      "nomeCamisa": "XAMROBEKOV",
+      "clube": "Tractor Sazi Tabriz FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "JIYANOV Ruslanbek",
+      "posicao": "MF",
+      "nomeCamisa": "JIYANOV",
+      "clube": "PFC Navbahor Namangan (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "URUNOV Oston",
+      "posicao": "MF",
+      "nomeCamisa": "URUNOV",
+      "clube": "Persepolis FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "NEMATOV Abduvohid",
+      "posicao": "GK",
+      "nomeCamisa": "NEMATOV",
+      "clube": "Nasaf Qarshi FC (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "NASRULLAEV Sherzod",
+      "posicao": "DF",
+      "nomeCamisa": "NASRULLAEV",
+      "clube": "Pakhtakor Tashkent FK (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "SHOMURODOV Eldor",
+      "posicao": "FW",
+      "nomeCamisa": "SHOMURODOV",
+      "clube": "Başakşehir FK (TUR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "ESHMURODOV Umar",
+      "posicao": "DF",
+      "nomeCamisa": "ESHMURODOV",
+      "clube": "Nasaf Qarshi FC (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "ERGASHEV Botirali",
+      "posicao": "GK",
+      "nomeCamisa": "ERGASHEV",
+      "clube": "FK Neftchi Farg'ona (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "KHAMDAMOV Dostonbek",
+      "posicao": "MF",
+      "nomeCamisa": "KHAMDAMOV",
+      "clube": "Pakhtakor Tashkent FK (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "ABDULLAEV Abdulla",
+      "posicao": "DF",
+      "nomeCamisa": "ABDULLAEV",
+      "clube": "Dibba FC (UAE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "GANIEV Azizjon",
+      "posicao": "MF",
+      "nomeCamisa": "GANIEV",
+      "clube": "Al Bataeh Club (UAE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "AMONOV Azizbek",
+      "posicao": "FW",
+      "nomeCamisa": "AMONOV",
+      "clube": "FK Dinamo Samarkand (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "SERGEEV Igor",
+      "posicao": "FW",
+      "nomeCamisa": "SERGEEV",
+      "clube": "Persepolis FC (IRN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "FAYZULLAEV Abbosbek",
+      "posicao": "MF",
+      "nomeCamisa": "FAYZULLAEV",
+      "clube": "Başakşehir FK (TUR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "ESANOV Sherzod",
+      "posicao": "MF",
+      "nomeCamisa": "ESANOV",
+      "clube": "FK Buxoro (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "KARIMOV Behruzjon",
+      "posicao": "DF",
+      "nomeCamisa": "KARIMOV",
+      "clube": "Surkhon FK (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "ULMASALIYEV Avazbek",
+      "posicao": "DF",
+      "nomeCamisa": "ULMASALIYEV",
+      "clube": "OKMK FK (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "UROZOV Jakhongir",
+      "posicao": "DF",
+      "nomeCamisa": "UROZOV",
+      "clube": "FK Dinamo Samarkand (UZB)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}

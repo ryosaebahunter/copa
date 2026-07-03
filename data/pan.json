@@ -1,0 +1,475 @@
+{
+  "pais": "Panama",
+  "codigo": "PAN",
+  "tecnico": "CHRISTIANSEN Thomas",
+  "jogadores": [
+    {
+      "numero": 1,
+      "nome": "MEJIA Luis",
+      "posicao": "GK",
+      "nomeCamisa": "MEJIA",
+      "clube": "Club Nacional (URU)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 2,
+      "nome": "BLACKMAN Cesar",
+      "posicao": "DF",
+      "nomeCamisa": "BLACKMAN",
+      "clube": "ŠK Slovan Bratislava (SVK)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 3,
+      "nome": "CORDOBA Jose",
+      "posicao": "DF",
+      "nomeCamisa": "CORDOBA",
+      "clube": "Norwich City FC (ENG)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 4,
+      "nome": "ESCOBAR Fidel",
+      "posicao": "DF",
+      "nomeCamisa": "F. ESCOBAR",
+      "clube": "Deportivo Saprissa (CRC)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 5,
+      "nome": "FARINA Edgardo",
+      "posicao": "DF",
+      "nomeCamisa": "FARIÑA",
+      "clube": "FC Pari Nizhny Novgorod (RUS)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 6,
+      "nome": "MARTINEZ Cristian",
+      "posicao": "MF",
+      "nomeCamisa": "MARTÍNEZ",
+      "clube": "Hapoel Kiryat Shmona FC (ISR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 7,
+      "nome": "RODRIGUEZ Jose Luis",
+      "posicao": "MF",
+      "nomeCamisa": "J.L. RODRÍGUEZ",
+      "clube": "FC Juárez (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 8,
+      "nome": "CARRASQUILLA Adalberto",
+      "posicao": "MF",
+      "nomeCamisa": "CARRASQUILLA",
+      "clube": "Pumas UNAM (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 9,
+      "nome": "RODRIGUEZ Tomas",
+      "posicao": "FW",
+      "nomeCamisa": "T. RODRÍGUEZ",
+      "clube": "Deportivo Saprissa (CRC)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 10,
+      "nome": "DIAZ Ismael",
+      "posicao": "MF",
+      "nomeCamisa": "ISMAEL",
+      "clube": "Club León (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 11,
+      "nome": "BARCENAS Edgar Yoel",
+      "posicao": "MF",
+      "nomeCamisa": "BÁRCENAS",
+      "clube": "Mazatlán FC (MEX)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 12,
+      "nome": "SAMUDIO Cesar",
+      "posicao": "GK",
+      "nomeCamisa": "SAMUDIO",
+      "clube": "CD Marathón (HON)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 13,
+      "nome": "RAMOS Jiovany",
+      "posicao": "DF",
+      "nomeCamisa": "RAMOS",
+      "clube": "Puerto Cabello CF (VEN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 14,
+      "nome": "HARVEY Carlos",
+      "posicao": "DF",
+      "nomeCamisa": "HARVEY",
+      "clube": "Minnesota United FC (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 15,
+      "nome": "DAVIS Eric",
+      "posicao": "DF",
+      "nomeCamisa": "DAVIS",
+      "clube": "CD Plaza Amador (PAN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 16,
+      "nome": "ANDRADE Andres",
+      "posicao": "DF",
+      "nomeCamisa": "ANDRADE",
+      "clube": "LASK Linz (AUT)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 17,
+      "nome": "FAJARDO Jose",
+      "posicao": "FW",
+      "nomeCamisa": "FAJARDO",
+      "clube": "CD Universidad Católica (ECU)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 18,
+      "nome": "WATERMAN Cecilio",
+      "posicao": "FW",
+      "nomeCamisa": "WATERMAN",
+      "clube": "CD Universidad De Concepción (CHI)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 19,
+      "nome": "QUINTERO Alberto",
+      "posicao": "MF",
+      "nomeCamisa": "QUINTERO",
+      "clube": "CD Plaza Amador (PAN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 20,
+      "nome": "GODOY Anibal",
+      "posicao": "MF",
+      "nomeCamisa": "GODOY",
+      "clube": "San Diego FC (USA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 21,
+      "nome": "YANIS Cesar",
+      "posicao": "MF",
+      "nomeCamisa": "YANIS",
+      "clube": "CD Cobresal (CHI)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 22,
+      "nome": "MOSQUERA Orlando",
+      "posicao": "GK",
+      "nomeCamisa": "MOSQUERA",
+      "clube": "Al Fayha FC (KSA)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 23,
+      "nome": "MURILLO Amir",
+      "posicao": "DF",
+      "nomeCamisa": "A. MURILLO",
+      "clube": "Beşiktaş JK (TUR)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 24,
+      "nome": "LONDONO Azarias",
+      "posicao": "FW",
+      "nomeCamisa": "LONDOÑO",
+      "clube": "CD Universidad Católica (ECU)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 25,
+      "nome": "MILLER Roderick",
+      "posicao": "DF",
+      "nomeCamisa": "MILLER",
+      "clube": "Turan Tovuz (AZE)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    },
+    {
+      "numero": 26,
+      "nome": "GUTIERREZ Jorge",
+      "posicao": "DF",
+      "nomeCamisa": "GUTIÉRREZ",
+      "clube": "Deportivo La Guaira (VEN)",
+      "atributos": {
+        "ataque": 0,
+        "defesa": 0,
+        "passe": 0,
+        "velocidade": 0,
+        "finalizacao": 0,
+        "reflexo": 0,
+        "resistencia": 0,
+        "cabeceio": 0,
+        "bolaParada": 0
+      }
+    }
+  ]
+}
